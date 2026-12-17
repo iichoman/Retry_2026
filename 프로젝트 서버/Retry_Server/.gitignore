@@ -1,0 +1,16 @@
+# Visual Studio 빌드 결과·설정
+.vs/
+x64/
+Win32/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.aps
+*.ipch
+*.VC.db
+*.VC.opendb
+# 실행하면 생기는 파일 (로그·측정·로컬 보관함)
+*.log
+logs/
+server_metrics*.csv
+**/Data/Economy/
